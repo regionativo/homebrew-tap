@@ -1,4 +1,4 @@
-# regionativo/tap
+# regionativo/homebrew-tap
 
 Homebrew recipes for my Mac apps.
 
