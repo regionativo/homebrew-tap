@@ -2,7 +2,7 @@ class ClaudeHq < Formula
   desc "Project-first control center for Claude Code, in tmux"
   homepage "https://github.com/regionativo/claude-hq"
   url "https://github.com/regionativo/claude-hq/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "FILL-IN-AFTER-TAGGING"
+  sha256 "866daf118cba8d078d74257476a19690d0afdce5340c4e48be1c3ac6a60c9b42"
   license "MIT"
 
   depends_on "fzf"
